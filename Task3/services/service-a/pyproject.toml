@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "service_a"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "opentelemetry-instrumentation-fastapi",
+    "httpx",
+]
+
+[tool.setuptools.packages.find]
+include = ["service_a*"]
